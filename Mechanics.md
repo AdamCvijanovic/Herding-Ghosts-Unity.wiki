@@ -11,9 +11,9 @@
 
 # UI
 
-## TIMER
+## Timer
 
-## FEAR BAR
+## Fear Bar
 
 
 # MENU'S
@@ -21,6 +21,10 @@
 ## Main Menu
 
 ## Pause Menu
+
+## Win Menu
+
+## Lose Menu
 
 
 # EASTER EGGS
