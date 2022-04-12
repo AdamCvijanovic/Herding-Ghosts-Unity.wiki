@@ -1,12 +1,22 @@
 # MOVEMENT
+## Player
+
+## NPC's
+
+
 
 # INTERACTION
 
-## Ghosts to Daughter
+## Ghosts interaction with Daughter
 
-## Ghosts to Grandma
+## Ghosts interaction with Objects
 
-## Ghosts to Objects
+## Grandma's interaction with Ghosts
+
+## Broom
+
+## Salt Shaker
+
 
 
 # UI
@@ -25,6 +35,7 @@
 ## Win Menu
 
 ## Lose Menu
+
 
 
 # EASTER EGGS
