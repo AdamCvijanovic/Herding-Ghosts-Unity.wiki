@@ -1,5 +1,3 @@
-
-
 * Player movement: 2D x & y axis
 * Object pickup: broom, salt
 * Salt to salt line: on drop salt becomes salt line
