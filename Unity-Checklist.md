@@ -4,6 +4,8 @@
 
 # IMAGES
 
+# ANIMATIONS
+
 # PREFABS
 
 # AUDIO
