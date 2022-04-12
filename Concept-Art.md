@@ -1,4 +1,6 @@
-# Daughter Concept Art
+# CHARACTER CONCEPT ART
+
+## Daughter Concept Art
 
 To be added
 
@@ -7,7 +9,7 @@ To be added
 
 
 
-# Grandma Concept Art
+## Grandma Concept Art
 
 To be added
 
@@ -15,16 +17,7 @@ To be added
 
 
 
-# Ghost Concept Art
-
-To be added
-
-
-
-
-
-
-# Environment Concept Art
+## Ghost Concept Art
 
 To be added
 
@@ -33,6 +26,18 @@ To be added
 
 
 
-# Object Concept Art
+# ENVIRONMENT CONCEPT ART
+
+## Background Concept Art
+
+To be added
+
+
+## Background Object Concept Art
+
+To be added
+
+
+## Interactive Object Concept Art
 
 To be added
