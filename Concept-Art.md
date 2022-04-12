@@ -12,22 +12,16 @@
 
 
 
-
-
-
-
 ## Grandma Concept Art
-
-To be added
-
-
+![Grandma Sprite (Back View)](https://user-images.githubusercontent.com/13725417/162930970-13c03872-10b1-4e38-9f5a-e80f59b4b985.png)
+![Grandma Sprite (Front View)](https://user-images.githubusercontent.com/13725417/162930980-42ea405c-95fd-4c39-be6d-3f766f3428fc.png)
+![Grandma Sprite (Left View)](https://user-images.githubusercontent.com/13725417/162930982-daa03f40-c693-4772-a9f9-894c492e17c9.png)
+![Grandma Sprite (Right View)](https://user-images.githubusercontent.com/13725417/162930984-82e4343b-3c54-40a3-9bdd-91794fead8d2.png)
 
 
 
 ## Ghost Concept Art
-
-To be added
-
+![IMG_1410](https://user-images.githubusercontent.com/13725417/162930885-a2c4e18d-678a-4550-882d-78ffdb0f90c6.PNG)
 
 
 
