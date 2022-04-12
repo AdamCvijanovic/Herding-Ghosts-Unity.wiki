@@ -15,6 +15,8 @@
 ![Grandma Sprite (Front View)](https://user-images.githubusercontent.com/13725417/162930980-42ea405c-95fd-4c39-be6d-3f766f3428fc.png)
 ![Grandma Sprite (Left View)](https://user-images.githubusercontent.com/13725417/162930982-daa03f40-c693-4772-a9f9-894c492e17c9.png)
 ![Grandma Sprite (Right View)](https://user-images.githubusercontent.com/13725417/162930984-82e4343b-3c54-40a3-9bdd-91794fead8d2.png)
+![Grandma_Concept_sheet](https://user-images.githubusercontent.com/13725417/162931701-51a43b89-147f-46d5-9c80-d0f07e234be1.png)
+![Grandma__Concepts_Lily](https://user-images.githubusercontent.com/13725417/162931708-fecf4766-e152-40e3-8071-16ea88edbfb5.png)
 
 
 
@@ -28,6 +30,7 @@
 # ENVIRONMENT CONCEPT ART
 
 ## Background Concept Art
+![Kitchen_Concepts_Lily](https://user-images.githubusercontent.com/13725417/162931746-09e54925-809e-44df-8008-b2f8176c7950.png)
 ![IMG_1409-1](https://user-images.githubusercontent.com/13725417/162930406-59f8c3a1-3993-45d7-9bb5-d5a78d03d8ca.png)
 
 
