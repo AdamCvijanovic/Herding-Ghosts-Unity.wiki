@@ -1,1 +1,0 @@
-This is the sidebar for how the underlying technology of the game works
