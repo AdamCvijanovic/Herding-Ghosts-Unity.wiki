@@ -1,6 +1,3 @@
-Top-Down Pixel Art
-Pinterest>> https://www.pinterest.com.au/lilywatson096/herding-ghosts/ 
-
 # Technical
 
 Unity Settings
