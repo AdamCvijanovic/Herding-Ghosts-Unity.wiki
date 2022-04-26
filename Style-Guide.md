@@ -70,8 +70,8 @@ Naughty dog ghost likes to bark and loaf around, being a trip hazard.
 
 # Equipment
 
-**Broom**
-- To shoo ghosts
-**Salt Shaker**
-- Temporary barrier
+* **Broom**
+* - To shoo ghosts
+* **Salt Shaker**
+* - Temporary barrier
 
