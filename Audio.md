@@ -40,13 +40,13 @@ Prefix: HG (Herding Ghosts)
 
 **Sound type**
 
-1. > Soundtrack- ST
+1. Soundtrack- ST
 
-1. > Sound effect- SE
+1. Sound effect- SE
 
-1. > Dialogue- D
+1. Dialogue- D
 
-1. > Miscellaneous- M 
+1. Miscellaneous- M 
 
 
 **Audio track name: (Snake_Case to be used for name)**
