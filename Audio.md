@@ -15,15 +15,15 @@ https://youtu.be/kXF3VYYa5TI
 
 ## Audio Recording:
 
-44.1kHz Sample frequency
+* 44.1kHz Sample frequency
 
-24-Bit depth
+* 24-Bit depth
 
-Pop Filter required.
+* Pop Filter required.
 
-30 seconds of Room Sound recorded during the session required.
+* 30 seconds of Room Sound recorded during the session required.
 
-If using a directional or cardioid microphone ensure that enough distance is maintained between mic and sound source to prevent proximity effect
+* If using a directional or cardioid microphone ensure that enough distance is maintained between mic and sound source to prevent proximity effect
 
 
 
