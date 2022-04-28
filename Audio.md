@@ -37,11 +37,11 @@ https://youtu.be/kXF3VYYa5TI
 
 ## Naming conventions:
 
-### Any audio files are to have the prefix "HG" (Herding Ghosts) in order to ensure clarity.
+**Any audio files are to have the prefix "HG" (Herding Ghosts) in order to ensure clarity.**
 
 ***
 
-### Audio tracks are to begin with the sound type at the beginning to ensure ease of identity
+**Audio tracks are to begin with the sound type at the beginning to ensure ease of identity**
 
 
 1. Soundtrack- ST
@@ -53,7 +53,7 @@ https://youtu.be/kXF3VYYa5TI
 1. Miscellaneous- M 
 
 
-### After the sound type has been added, the name of the track is to be added next. Snake_Case is to be used, and all words are to begin with a capitalized letter. Name hierarchy is as follows.
+**After the sound type has been added, the name of the track is to be added next. Snake_Case is to be used, and all words are to begin with a capitalized letter. Name hierarchy is as follows.**
 
 
 
