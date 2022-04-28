@@ -40,7 +40,7 @@ If using a directional or cardioid microphone ensure that enough distance is mai
 
 ***
 
-###Audio tracks are to begin with the sound type at the beginning to ensure ease of identity
+### Audio tracks are to begin with the sound type at the beginning to ensure ease of identity
 
 
 1. Soundtrack- ST
