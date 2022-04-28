@@ -52,7 +52,7 @@ If using a directional or cardioid microphone ensure that enough distance is mai
 1. Miscellaneous- M 
 
 
-**Audio track name: (Snake_Case to be used for name)**
+### After the sound type has been added, the name of the track is to be added next. Snake_Case is to be used, and all words are to begin with a capitalized letter.
 
 
 ### Name hierarchy
