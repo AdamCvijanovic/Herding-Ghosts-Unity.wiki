@@ -36,7 +36,7 @@ If using a directional or cardioid microphone ensure that enough distance is mai
 
 ## Naming conventions:
 
-Prefix: HG (Herding Hhosts) 
+Prefix: HG (Herding Ghosts) 
 
 ###Sound type:
 >Soundtrack- ST
@@ -44,15 +44,15 @@ Prefix: HG (Herding Hhosts)
 >Dialogue- D
 >Miscellaneous- M 
 
-Audio track name: (snake_case to be used for name)
+Audio track name: (Snake_Case to be used for name)
 
 ### Name hierarchy:
 
-1>Main name (e.g. Ghost)
-2>Sub name (e.g. Ghost_Cat)
-3>sound descriptor (e.g. "Grandma_Pain")
-4>optional sound descriptor (e.g. "Pain-UpPitch")
-5>track number (e.g. "Ghost_Cat_Meow-3")
+1: Main name (e.g. Ghost)
+2: Sub name (e.g. Ghost_Cat)
+3: sound descriptor (e.g. "Grandma_Pain")
+4: optional sound descriptor (e.g. "Pain-UpPitch")
+5: track number (e.g. "Ghost_Cat_Meow-3")
 
 
 Example: HG-SE-Grandma_Attack-3
