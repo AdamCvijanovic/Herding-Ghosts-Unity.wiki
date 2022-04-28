@@ -64,7 +64,10 @@ Prefix: HG (Herding Ghosts)
 
 1. Track number (e.g. "Ghost_Cat_Meow-3")
 
-
 Example: HG-SE-Grandma_Attack-3
+
+
+***
+
 
 Any track iterations such as re-recordinga are to be added with the iteration number followed by "--" in order to ensure there is no confusion with the track number. Example: "Ghost_Cat_Meow-2.0--3")
