@@ -38,35 +38,33 @@ If using a directional or cardioid microphone ensure that enough distance is mai
 
 Prefix: HG (Herding Ghosts) 
 
+**Sound type**
 
-### Sound type
+1. > Soundtrack- ST
 
-Soundtrack- ST
+1. > Sound effect- SE
 
-Sound effect- SE
+1. > Dialogue- D
 
-Dialogue- D
-
-Miscellaneous- M 
+1. > Miscellaneous- M 
 
 
-Audio track name: (Snake_Case to be used for name)
+**Audio track name: (Snake_Case to be used for name)**
+
 
 ### Name hierarchy
 
-1: Main name (e.g. Ghost)
+1. Main name (e.g. Ghost)
 
-2: Sub name (e.g. Ghost_Cat)
+1. Sub name (e.g. Ghost_Cat)
 
-3: sound descriptor (e.g. "Grandma_Pain")
+1. Sound descriptor (e.g. "Grandma_Pain")
 
-4: optional sound descriptor (e.g. "Pain-UpPitch")
+1. Optional sound descriptor (e.g. "Pain-UpPitch")
 
-5: track number (e.g. "Ghost_Cat_Meow-3")
+1. Track number (e.g. "Ghost_Cat_Meow-3")
 
 
 Example: HG-SE-Grandma_Attack-3
 
-Any track iterations such as re-recordinga are to be added with the iteration number followed by "--" in order to ensure there is no confusion with the track number. 
-
-Example: "Ghost_Cat_Meow-2.0--3")
+Any track iterations such as re-recordinga are to be added with the iteration number followed by "--" in order to ensure there is no confusion with the track number. Example: "Ghost_Cat_Meow-2.0--3")
