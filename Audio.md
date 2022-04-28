@@ -29,10 +29,11 @@ If using a directional or cardioid microphone ensure that enough distance is mai
 
 ## Audio Exporting:
 
-44.1kHz sample frequency
+* 44.1kHz sample frequency
 
-16-Bit depth
+* 16-Bit depth
 
+* save project file on device
 
 ## Naming conventions:
 
