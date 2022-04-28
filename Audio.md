@@ -36,9 +36,12 @@ If using a directional or cardioid microphone ensure that enough distance is mai
 
 ## Naming conventions:
 
-Prefix: HG (Herding Ghosts) 
+### Any audio files are to have the prefix "HG" (Herding Ghosts) in order to ensure clarity.
 
-**Sound type**
+***
+
+###Audio tracks are to begin with the sound type at the beginning to ensure ease of identity
+
 
 1. Soundtrack- ST
 
