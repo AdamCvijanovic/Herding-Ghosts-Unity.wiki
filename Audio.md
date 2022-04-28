@@ -40,18 +40,26 @@ Prefix: HG (Herding Ghosts)
 
 ###Sound type:
 >Soundtrack- ST
+
 >Sound effect- SE
+
 >Dialogue- D
+
 >Miscellaneous- M 
+
 
 Audio track name: (Snake_Case to be used for name)
 
-### Name hierarchy:
+###Name hierarchy:
 
 1: Main name (e.g. Ghost)
+
 2: Sub name (e.g. Ghost_Cat)
+
 3: sound descriptor (e.g. "Grandma_Pain")
+
 4: optional sound descriptor (e.g. "Pain-UpPitch")
+
 5: track number (e.g. "Ghost_Cat_Meow-3")
 
 
