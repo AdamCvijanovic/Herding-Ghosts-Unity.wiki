@@ -38,19 +38,21 @@ If using a directional or cardioid microphone ensure that enough distance is mai
 
 Prefix: HG (Herding Ghosts) 
 
-###Sound type:
->Soundtrack- ST
 
->Sound effect- SE
+### Sound type
 
->Dialogue- D
+Soundtrack- ST
 
->Miscellaneous- M 
+Sound effect- SE
+
+Dialogue- D
+
+Miscellaneous- M 
 
 
 Audio track name: (Snake_Case to be used for name)
 
-###Name hierarchy:
+### Name hierarchy
 
 1: Main name (e.g. Ghost)
 
