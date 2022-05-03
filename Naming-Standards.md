@@ -4,7 +4,7 @@ For FOLDERS use PascalCase eg. GeneralFolder
 
 For ART ASSETS use camelCase eg. artAsset
 
-For SOUND ASSETS use snake_case eg. sound_asset
+For SOUND ASSETS consult the naming conventions in AUDIO
 
 For SCRIPTS use PascalCase Eg. ScriptAsset
 
