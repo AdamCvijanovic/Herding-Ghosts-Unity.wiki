@@ -9,11 +9,7 @@ https://open.spotify.com/track/48HO4B8qWGEIYS8Sn3T6ZX?si=LjfKAt0qS9mcwDXzTT_mug&
 
 https://youtu.be/kXF3VYYa5TI
 
-# MUSIC
 
-# SOUND EFFECTS
-
-# TECHNICAL PARAMETERS
 
 ## Audio Recording:
 
