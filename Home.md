@@ -8,7 +8,6 @@ Welcome to the Herding Ghosts wiki!
 
 **LINKS TO WIKI PAGES**
 
-[Aesthetics](https://github.com/AdamCvijanovic/Herding-Ghosts-Unity/wiki/Aesthetics)
 
 [Animations](https://github.com/AdamCvijanovic/Herding-Ghosts-Unity/wiki/Animations)
 
