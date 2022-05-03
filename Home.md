@@ -27,8 +27,6 @@ Welcome to the Herding Ghosts wiki!
 
 [Naming Standards](https://github.com/AdamCvijanovic/Herding-Ghosts-Unity/wiki/Naming-Standards)
 
-[NPC](https://github.com/AdamCvijanovic/Herding-Ghosts-Unity/wiki/NPC)
-
 [Style Guide](https://github.com/AdamCvijanovic/Herding-Ghosts-Unity/wiki/Style-Guide)
 
 [Unity Checklist](https://github.com/AdamCvijanovic/Herding-Ghosts-Unity/wiki/Unity-Checklist)
