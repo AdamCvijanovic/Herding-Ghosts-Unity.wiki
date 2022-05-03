@@ -14,7 +14,11 @@ The NPCs move through a 2D Navmesh system with the daughter going to her objecti
 
 ## Ghosts interaction with Objects
 
+## Possessed Items interaction with Daughter
+
 ## Grandma's interaction with Ghosts
+
+## Grandma's interaction with Possessed Items
 
 ## Broom
 
