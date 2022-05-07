@@ -4,7 +4,7 @@ This section of the wiki will serve as an overview and primer for the audio elem
 
 # Music
 
-## INFLUENCES
+## Influences
 
 The musical compositions below are some of the musical influences that were referenced during soundtrack ideation.
 
@@ -14,6 +14,8 @@ https://www.youtube.com/watch?v=SHvhps47Lmc
 https://youtu.be/kXllNPap39A
 
 https://youtu.be/_CzSCWpF7TM
+
+https://youtu.be/omVFjGHx0FQ
 
 https://open.spotify.com/track/48HO4B8qWGEIYS8Sn3T6ZX?si=ddee217c377845df
 
@@ -30,20 +32,22 @@ Important elements of the sample tracks
 
 ## General overview of musical influences:
 
-The sample tracks convey a theme of relaxed domesticity that shies away from grand spectacle in favour of a calm, inviting listening experience that transports the audience to a soundscape evocative of fields overflowing with flowers and warm summer days by the seaside. tracks such as "Little by Little" by Milkoi and excerpts from "The Legend of Zelda" soundtrack use warm piano melodies, minimalist percussion tracks, and string ensembles in a style reminiscent of games such as Stardew Valley, Animal Crossing, and Valheim. The aforementioned games utilize a gameplay loop that centres around exploration, farming, and day-to-day chores in order to create a casual, low-stakes player experience. 
+The sample tracks convey a theme of relaxed domesticity that shies away from grand spectacle in favour of a calm, inviting listening experience that transports the audience to a soundscape evocative of fields overflowing with flowers and warm summer days by the seaside. tracks such as "Little by Little" by Milkoi and excerpts from "The Legend of Zelda" soundtrack use warm piano melodies, minimalist percussion tracks, and string ensembles in a style reminiscent of games such as Stardew Valley, Animal Crossing, and Valheim. The aforementioned games utilise a gameplay loop that centres around exploration, farming, and day-to-day chores in order to create a casual, low-stakes player experience. 
 
 It is to be noted that while most of the musical tracks in the sample portfolio above were mastered digitally, the overwhelming majority of the tracks retain an analogue theme in that electronic sampling and editing was kept to a minimum in order to preserve the natural inconsistencies and peculiarities that occur when humans operate instruments. An example of this is "Little by Little" by Milkoi in which the only instrument is a piano that floats through the song as if it were a small child playing hopscotch, the tempo speeding up and slowing down at the musician's whim in a style that is impossible to imitate with pre-recorded samples placed haphazardly in an audio editing project. 
 
 This retention of the analogue elements of musical performance is a strongly encouraged during music composition for "Herding Ghosts" in order to retain an intimate, organic musical "feel" that is free of any dilution by intrusive special effects.
 
 
-# 
+# In-game Audio
+
+## Influences
 
 
 
 
 
-
+# Technical Parameters 
 
 ## Audio Recording:
 
