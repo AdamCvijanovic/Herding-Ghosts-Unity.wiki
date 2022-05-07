@@ -1,3 +1,7 @@
+# Introduction
+
+This section of the wiki will serve as an overview and primer for the audio element of "Herding Ghosts". This page will cover the technical parameters of audio production such as bit depth and file format as well as the influences and references used during music composition and explanations of thematic and stylistic choices made during production.
+
 # Music
 
 ## INFLUENCES
@@ -33,7 +37,7 @@ It is to be noted that while most of the musical tracks in the sample portfolio 
 This retention of the analogue elements of musical performance is a strongly encouraged during music composition for "Herding Ghosts" in order to retain an intimate, organic musical "feel" that is free of any dilution by intrusive special effects.
 
 
-# Audio
+# 
 
 
 
