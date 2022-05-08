@@ -66,15 +66,19 @@ https://www.youtube.com/watch?v=wgzBEOWlV88
 * The tracks are all relatively simple in composition
 * The tracks have a slightly stylised cartoon element to them
 
-## General overview of audio inspirations
+### General overview of audio inspirations
 
 The audio cues in the portfolio above share a theme of calmness and simplicity. It is important to note that "Herding Ghosts" is a video game that reflects these themes and thus when creating audio it is important to maintain a mindset of "less is more". The role of sound design is to increase the amount of player immersion and a flashy audio stab with multiple layers worth of effects is one of the fastest ways to break a player's attention from playing as a grandmother who swats away ghost cats. 
 
-Below are some guidelines that are to be kept in mind during sound production. These guidelines are in no particular order and are to be used as production aides rather than hard rules.
+### Below are some guidelines that are to be kept in mind during sound production. These guidelines are in no particular order and are to be used as production aides rather than hard rules.
 
 1. All audio stabs/tracks are to be easily identifiable as the action they are meant to represent. (i.e. a broom swish should be recognisable without the listener knowing the track name or being told what they are hearing beforehand.)
 
-1. Layering is to be kept to a minimum. Excessive layering can lead to a muddied sound profile and can subtract from guideline 1.
+1. Layering is to be kept to a minimum. Excessive layering can lead to a muddied sound profile and can subtract from guideline one.
+
+1. Audio tracks are to maintain a stylised theme in line with the slice-of-life aesthetic of "Herding Ghosts". Audio stabs should evoke what someone imagines an action sounds like. (i.e. a broom smack sound should contain both the rustle of broom bristles as well as a stylised wind swoosh sound.)
+
+1. Audio tracks should keep audio panning to a minimum. "Herding Ghosts" is a top-down game, and excessive panning clutters the soundscape and can hamper player immersion and gamesense.
 
 
 
