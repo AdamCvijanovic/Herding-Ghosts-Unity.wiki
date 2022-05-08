@@ -9,7 +9,7 @@ This section of the wiki will serve as an overview and primer for the audio elem
 The musical compositions below are some of the musical influences that were referenced during soundtrack ideation.
 
 
-https://www.youtube.com/watch?v=SHvhps47Lmc
+https://youtu.be/SHvhps47Lmc
 
 https://youtu.be/WGLc_0mtQ7g
 
