@@ -43,8 +43,7 @@ This retention of the analogue elements of musical performance is a strongly enc
 
 # In-game Audio
 
-## Influences
-
+## Inspirations
 below are a list of sound effects and audio cues that are examples of the audio and sound effect theme that will be referenced during production
 
 
@@ -58,7 +57,7 @@ https://youtu.be/eGPI76PVjnw
 
 https://www.youtube.com/watch?v=wgzBEOWlV88
 
-## Important elements of sample tracks
+### Important elements of sample tracks
 
 * The tracks use a balanced frequency range (no large difference between bass, mid, and treble)
 * The tracks have no startling sound elements
@@ -66,7 +65,7 @@ https://www.youtube.com/watch?v=wgzBEOWlV88
 * The tracks are all relatively simple in composition
 * The tracks have a slightly stylised cartoon element to them
 
-### General overview of audio inspirations
+## General overview of audio influences and guidelines
 
 The audio cues in the portfolio above share a theme of calmness and simplicity. It is important to note that "Herding Ghosts" is a video game that reflects these themes and thus when creating audio it is important to maintain a mindset of "less is more". The role of sound design is to increase the amount of player immersion and a flashy audio stab with multiple layers worth of effects is one of the fastest ways to break a player's attention from playing as a grandmother who swats away ghost cats. 
 
