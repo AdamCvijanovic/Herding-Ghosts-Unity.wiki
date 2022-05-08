@@ -68,7 +68,14 @@ https://www.youtube.com/watch?v=wgzBEOWlV88
 
 ## General overview of audio inspirations
 
-"Herding Ghosts" is a very stylised game with 
+The audio cues in the portfolio above share a theme of calmness and simplicity. It is important to note that "Herding Ghosts" is a video game that reflects these themes and thus when creating audio it is important to maintain a mindset of "less is more". The role of sound design is to increase the amount of player immersion and a flashy audio stab with multiple layers worth of effects is one of the fastest ways to break a player's attention from playing as a grandmother who swats away ghost cats. 
+
+Below are some guidelines that are to be kept in mind during sound production. These guidelines are in no particular order and are to be used as production aides rather than hard rules.
+
+1. All audio stabs/tracks are to be easily identifiable as the action they are meant to represent. (i.e. a broom swish should be recognisable without the listener knowing the track name or being told what they are hearing beforehand.)
+
+1. Layering is to be kept to a minimum. Excessive layering can lead to a muddied sound profile and can subtract from guideline 1.
+
 
 
 # Technical Parameters 
