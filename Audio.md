@@ -11,6 +11,8 @@ The musical compositions below are some of the musical influences that were refe
 
 https://www.youtube.com/watch?v=SHvhps47Lmc
 
+https://youtu.be/WGLc_0mtQ7g
+
 https://youtu.be/kXllNPap39A
 
 https://youtu.be/_CzSCWpF7TM
@@ -22,15 +24,15 @@ https://open.spotify.com/track/48HO4B8qWGEIYS8Sn3T6ZX?si=ddee217c377845df
 https://youtu.be/kXF3VYYa5TI
 
 
-Important elements of the sample tracks
+## Important elements of the sample tracks
 
 * The use of upbeat/warm piano melodies
 * The use of unconventional time signatures (i.e. 3/4, 3/3)
-* The utilization of strings create a light, airy mood
+* The utilisation of strings create a light, airy mood
 * The lack of/minimal implementation of percussion
 * The general theme of happiness and relaxation
 
-## General overview of musical influences:
+## Overview of musical inspirations
 
 The sample tracks convey a theme of relaxed domesticity that shies away from grand spectacle in favour of a calm, inviting listening experience that transports the audience to a soundscape evocative of fields overflowing with flowers and warm summer days by the seaside. tracks such as "Little by Little" by Milkoi and excerpts from "The Legend of Zelda" soundtrack use warm piano melodies, minimalist percussion tracks, and string ensembles in a style reminiscent of games such as Stardew Valley, Animal Crossing, and Valheim. The aforementioned games utilise a gameplay loop that centres around exploration, farming, and day-to-day chores in order to create a casual, low-stakes player experience. 
 
@@ -43,11 +45,34 @@ This retention of the analogue elements of musical performance is a strongly enc
 
 ## Influences
 
+below are a list of sound effects and audio cues that are examples of the audio and sound effect theme that will be referenced during production
 
 
+https://www.youtube.com/watch?v=6Nlpu3fdVnU
+
+https://youtu.be/sKd1mwB1I3g
+
+https://youtu.be/9RtngtRBJf4
+
+https://youtu.be/eGPI76PVjnw
+
+https://www.youtube.com/watch?v=wgzBEOWlV88
+
+## Important elements of sample tracks
+
+* The tracks use a balanced frequency range (no large difference between bass, mid, and treble)
+* The tracks have no startling sound elements
+* The tracks are audibly unique and easily identifiable in the audio mix
+* The tracks are all relatively simple in composition
+* The tracks have a slightly stylised cartoon element to them
+
+## General overview of audio inspirations
+
+"Herding Ghosts" is a very stylised game with 
 
 
 # Technical Parameters 
+
 
 ## Audio Recording:
 
@@ -65,11 +90,13 @@ This retention of the analogue elements of musical performance is a strongly enc
 
 ## Audio Exporting:
 
+
 * 44.1kHz sample frequency
 
 * 16-Bit depth
 
 * save project file on device
+
 
 ## Naming conventions:
 
