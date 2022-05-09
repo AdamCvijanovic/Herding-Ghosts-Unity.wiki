@@ -24,7 +24,7 @@ https://open.spotify.com/track/48HO4B8qWGEIYS8Sn3T6ZX?si=ddee217c377845df
 https://youtu.be/kXF3VYYa5TI
 
 
-## Important elements of the sample tracks
+## Important elements of sample tracks
 
 * The use of upbeat/warm piano melodies
 * The use of unconventional time signatures (i.e. 3/4, 3/3)
@@ -54,7 +54,7 @@ Below are some guidelines that are to be kept in mind during sound production. T
 
 # In-game Audio
 
-## Inspirations
+## Influences
 below are a list of sound effects and audio cues that are examples of the audio and sound effect theme that will be referenced during production
 
 
