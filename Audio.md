@@ -32,7 +32,7 @@ https://youtu.be/kXF3VYYa5TI
 * The lack of/minimal implementation of percussion
 * The general theme of happiness and relaxation
 
-## Overview of musical inspirations
+## Overview of musical influences
 
 The sample tracks convey a theme of relaxed domesticity that shies away from grand spectacle in favour of a calm, inviting listening experience that transports the audience to a soundscape evocative of fields overflowing with flowers and warm summer days by the seaside. tracks such as "Little by Little" by Milkoi and excerpts from "The Legend of Zelda" soundtrack use warm piano melodies, minimalist percussion tracks, and string ensembles in a style reminiscent of games such as Stardew Valley, Animal Crossing, and Valheim. The aforementioned games utilise a gameplay loop that centres around exploration, farming, and day-to-day chores in order to create a casual, low-stakes player experience. 
 
