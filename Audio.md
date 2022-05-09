@@ -51,6 +51,8 @@ Below are some guidelines that are to be kept in mind during sound production. T
 
 1. Reduce the range of instruments and effects used in tracks. A consistent theme must be maintained in the soundtrack, and implementation of unconventional instruments and production techniques halfway through production can create a jarring break in aesthetic.
 
+1. Implement unconventional time signatures. Time signatures such as 3/4 create interesting track dynamics and encourage experimentation as well as keeping a distance from formulaic pop music tracks that use 4/4 "four on the floor" time signatures.
+
 
 # In-game Audio
 
