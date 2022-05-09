@@ -40,6 +40,17 @@ It is to be noted that while most of the musical tracks in the sample portfolio 
 
 This retention of the analogue elements of musical performance is a strongly encouraged during music composition for "Herding Ghosts" in order to retain an intimate, organic musical "feel" that is free of any dilution by intrusive special effects.
 
+## Soundtrack guidelines
+Below are some guidelines that are to be kept in mind during sound production. These guidelines are in no particular order and are to be used as production aides rather than hard rules.
+
+1. Use as many analogue influences as possible. while most of the music production will involve virtual instruments, it is important to retain elements of real life instruments.
+
+1. Keep project tracks to a minimum. Excessive project tracks can lead to cluttering in the track as well as excessive complexity.
+
+1. Reduce the implementation of audio effects and inserts. implementing too many inserts such as reverb, echo, panning, etc, can lead to track muddying as well as a feeling of over-refinement that does not gel with the "Herding Ghosts" aesthetic.
+
+1. Reduce the range of instruments and effects used in tracks. A consistent theme must be maintained in the soundtrack, and implementation of unconventional instruments and production techniques halfway through production can create a jarring break in aesthetic.
+
 
 # In-game Audio
 
@@ -86,9 +97,13 @@ Below are some guidelines that are to be kept in mind during sound production. T
 # Technical Parameters 
 
 
-## Audio Recording:
+## Audio Recording and Production:
 
 * 44.1kHz Sample frequency
+
+* A -6Db level to be maintained on master track
+
+* System master volume to be kept at 50% to ensure consistency
 
 * 24-Bit depth
 
