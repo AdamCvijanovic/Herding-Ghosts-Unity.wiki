@@ -113,7 +113,7 @@ Below are some guidelines that are to be kept in mind during sound production. T
 
 * 30 seconds of Room Sound recorded during the session required.
 
-* If using a directional or cardioid microphone ensure that enough distance is maintained between mic and sound source to prevent proximity effect
+* If using a Condenser microphone, ensure that enough distance is maintained between mic and sound source to prevent proximity effect
 
 
 
