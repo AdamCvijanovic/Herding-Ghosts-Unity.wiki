@@ -124,8 +124,11 @@ Below are some guidelines that are to be kept in mind during sound production. T
 
 * 16-Bit depth
 
-* save project file on device
+* Save project file on device
 
+* All stems are to be saved in a folder with the name of the target audio folder and placed in "Herding Ghosts Audio" > "Stems" file path.
+
+* All track batches are to include the DAW file inside the track folder. The main DAW folder is to have an identical name to the track name and must include a named DAW file (Such as an Ableton .als file) and a project backup made using the project backup function (such as Ableton's "Collect All and Save" function)
 
 ## Naming conventions:
 
