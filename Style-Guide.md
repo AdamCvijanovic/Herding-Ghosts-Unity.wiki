@@ -1,35 +1,47 @@
 # Technical
 
-**Unity Settings**
-* Add Pixel Perfect Camera component to Camera
-
 **Unity Import Settings**
-* Pixels Per Unit = 32
+* Pixels Per Unit = 32 (This needs to be the same for every asset to retain pixel size consistency)
 * Filter mode = Point
 * Compression = None
 
-# Using 2D Tilemap Extras Plugin
-* Documentation: https://github.com/Unity-Technologies/2d-extras 
-* Rule Tile Tutorial (autofill setting for making environments quickly) https://youtu.be/IS_RIdYZa9M
-* Animated Tile Tutorial https://youtu.be/65IrtBEZeVs
+# Size Consistency
+
+Rule of thumb: Use the Player Character sprite as a reference for size when working on everything. 
+* Player character - 64x64
+* Customer sprites - 64x64
+* Background tiles - 32x32
+* Ingredient sprites - 24x24
+* Crop sprites - 32x32
+
+![Size Comparisons](https://user-images.githubusercontent.com/98629617/185556350-94e09293-ff36-47e2-a328-2946a7f5c623.PNG)
+
+_The apple is 24px which looks a little giant next to her still but it's the smallest we can get without reducing the level of detail._
 
 # Unity 2D URP Lighting 
 
-# Pixel Art Style Tips
-![Capture](https://user-images.githubusercontent.com/13725417/162934345-f980d38c-9074-4458-983a-d45951a4da2a.PNG)
+# Overall Style
 
-# Lighting
-Light comes from the top left. Warm light, cool shadow.
-Diagram: https://drive.google.com/file/d/1darblBlIUEgjrZFOm-cVaLDyLN5zgOYm/view?usp=sharing 
-# Line Art
-Line art isn’t just one colour but changes depending on the lighting. Avoid jaggies and ambiguity.
-Diagram: https://drive.google.com/file/d/1qB8F5cYMZ0uy5ytpgtAnqPXfd8EXULvi/view?usp=sharing
+* Every sprite has some form of line art which is typically drawn first to discern readability 
+* Line art is never black, it is is usually a darker and hue-shifted variation on the fill colour
+* Blending modes are used to add vibrancy
+
+![IngredientsSample](https://user-images.githubusercontent.com/98629617/185557285-51834ff8-10ec-47cd-9c1b-34daf7c899bc.PNG)
+
 
 # Colour Palette
-- Soft earthy tones, mostly light warm hues. 
+
+Here is a rough guide for the colours in the game
+These don't need to be perfect nor is there a restriction on using only these colours. However be mindful of which colours are saturated/desaturated, warm or cool hued when looking over the palette you're using. If you need a purple or brown colour pick from this and see how the rest of the colour palette looks with it. Overall the palette of each room should look soft and cohesive.
+
+![PaletteBasic](https://user-images.githubusercontent.com/98629617/185560273-630b592e-eace-4f27-a9d7-9f9d5a9e3c11.PNG)
+
 
 # Inspiration / Vibes
-**Pinterest** https://www.pinterest.com.au/lilywatson096/herding-ghosts/ 
+
+**Pinterest** https://www.pinterest.com.au/lilywatson096/herding-ghosts/
+
+_The pinterest is updated frequently so if you're looking for references or inspiration there is likely already some pinned ^^_
 
 **Keywords**
 - Cottagecore
@@ -41,20 +53,47 @@ Diagram: https://drive.google.com/file/d/1qB8F5cYMZ0uy5ytpgtAnqPXfd8EXULvi/view?
 - Spoopy
 
 # Characters
-**Grandma (Player)**
-Sweet old lady who can kick ghost butt! Think old version Sophie from Howl's Moving Castle. More round and gentle than crone-like for an old lady.
+**Player Character**
+A cute young witch with a bright and bubbly personality. She is working in the kitchen or garden most of the time so she should be wearing some sort of apron.
 
-**Granddaughter**
-Cute girl, wears an apron as she's working at the cafe. She should be endearing to the player.
+**Ghost Customer**
+The customers will use the same base ghost sprite/animation with a few changes like facial expression or accessories (a scarf or hat maybe)
 
-**Ghost Cat**
-Mischievous cat ghost likes to knock things over.
+**Ghost Cat Helper**
+A cat that kneads dough and overall helps the player by mixing ingredients at the table workstation
 
-**Ghost Dog**
-Naughty dog ghost likes to bark and loaf around, being a trip hazard.
+**Ghost Dog Helper**
+A dog that carries items for the player
 
+# Animations
 
-# Haunts
+*Player*
+- Walk
+- Idle
+- Concentrating
+- Victory pose
+- Failed recipe 
+
+*Ghost Cat*
+- Kneading dough
+- Idle
+
+*Ghost Dog*
+- Walk
+
+*Customer*
+- Walk/floating
+
+*Food cooking*
+- Cauldron stir/bubbles
+- Oven on/off
+- Sparkle on finished food
+
+*Crops*
+- Sprouts
+- Almost
+- Fully Grown
+
 
 **Haunted Fridge**
 - Ghost trying to steal condiments from the fridge
@@ -71,7 +110,7 @@ Naughty dog ghost likes to bark and loaf around, being a trip hazard.
 # Equipment
 
 * **Broom**
-* - To shoo ghosts
+* - To shoo ghosts, clean up mess
 * **Salt Shaker**
 * - Temporary barrier
 
