@@ -65,35 +65,9 @@ A cat that kneads dough and overall helps the player by mixing ingredients at th
 **Ghost Dog Helper**
 A dog that carries items for the player
 
-# Animations
 
-*Player*
-- Walk
-- Idle
-- Concentrating
-- Victory pose
-- Failed recipe 
 
-*Ghost Cat*
-- Kneading dough
-- Idle
-
-*Ghost Dog*
-- Walk
-
-*Customer*
-- Walk/floating
-
-*Food cooking*
-- Cauldron stir/bubbles
-- Oven on/off
-- Sparkle on finished food
-
-*Crops*
-- Sprouts
-- Almost
-- Fully Grown
-
+If we still do possession 
 
 **Haunted Fridge**
 - Ghost trying to steal condiments from the fridge
