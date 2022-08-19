@@ -1,4 +1,27 @@
+
 # CHARACTER CONCEPT ART
+
+## Witch Player Character
+
+![Witch_Player_Sketches_Shaded](https://user-images.githubusercontent.com/98629617/185569155-433fd1e5-adae-4331-bd35-e58e8b9a9b9b.png)
+![Witch_Player_ColourVariation](https://user-images.githubusercontent.com/98629617/185569166-e65ed3aa-80a7-4ddf-b1a6-803f19706b0d.png) (lily)
+
+## Ghost Customers
+
+## Ghost Cat Worker
+
+## Ghost Dog Worker
+
+# Prop Concepts
+![Bakery_Concepts](https://user-images.githubusercontent.com/98629617/185569414-a3b9e365-ef88-4bc0-8eae-41add03b9b36.png) (lily)
+
+# Level Concepts
+![IMG_1667](https://user-images.githubusercontent.com/98629617/185570346-26091f09-94bd-44fb-b204-fbb97883ef10.png) (steven)
+![greenhouse sketch](https://user-images.githubusercontent.com/98629617/185569667-608de79e-2d29-44d1-b851-0ebc0e4789e6.png) 
+![Outdoor_Lvl_Concept](https://user-images.githubusercontent.com/98629617/185569694-fa07da8a-4059-4678-b4a2-ff945f73f3c4.png)
+![Bakery Shopfront Rough Sketches](https://user-images.githubusercontent.com/98629617/185569482-72e72064-ea1b-4347-8047-08c41f32cca4.PNG)
+![Baker_Shopfront_Concepts](https://user-images.githubusercontent.com/98629617/185569551-01dd43fc-72e7-4f9b-a466-809d669a551c.png) (lily)
+
 
 ## Daughter Concept Art
 
