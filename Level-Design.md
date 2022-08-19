@@ -1,3 +1,49 @@
+SEMESTER 2 CHANGES:
+We're no longer building maps from tile maps, instead we have a house layout design and each room will be drawn individually and placed together on a tile map to be placed into the scene.
+
+# Size Consistency
+
+- Tiles should slot onto a 32x32 grid
+- Walls are 3 tiles tall
+- Always place the PC in the scene to ensure the sizing isn't off
+
+# Shop
+
+This is where players will interact with ghost customers and deliver their orders
+- Cash register
+- Bakery displays
+- Door bell
+
+# Kitchen
+
+Where the magic(al baking) happens
+- Oven
+- Stove
+- Prep station
+- Refinery (cauldron/alchemy table)
+
+# Greenhouse
+
+Where the player grows and picks ingredients
+
+- Will need to be able to interact with all 11 ingredients
+
+# Pantry
+
+Where pre-picked ingredients live
+- Shelf interaction
+
+
+# Living Area
+
+No function, just makes it look like a complete house
+
+
+
+
+# SEMESTER 1:
+
+
 # DETAILS
 The level designs were created in a 200x200 (small), 250x250 (medium) and 300x300 (large) format for a 20, 25 and 30 10x10 block grid ensuring everything was scaled correctly.
 
