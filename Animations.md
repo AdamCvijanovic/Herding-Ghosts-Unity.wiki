@@ -1,3 +1,23 @@
+# Technical
+
+***Sprite sheet***
+
+Set canvas to the resolution of the sprite (32x or 64x). Times it by how many frames there are in the animation.
+3 frame walk example:
+
+![WalkSheetExample](https://user-images.githubusercontent.com/98629617/185566651-f0f0f0be-f816-48d0-ad51-f4417d022330.png)
+
+***Unity Setup***
+
+In Unity on the sprite sheet asset:
+- Select "Multiple" sprites and slice them by the resolution of the sprite (64/32/24)
+- The rest have the same settings as in the Style Guide
+- Open "Animation" and "Animator" windows
+- Make a new animation file, title it something specific ie Player Walk Left/right/up/down, Ghost Customer Idle, etc. and place in it's own folder
+- Click on the sprite sheet asset to open and view sliced frames
+- Place frames along timeline and space them so it looks good
+
+
 # Animations
 
 *Player*
