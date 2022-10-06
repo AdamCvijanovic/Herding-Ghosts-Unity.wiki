@@ -67,6 +67,23 @@ _**Asset Prefabs**_
 * Crop Prefabs
 * Pantry Prefab
 
+# Layering in Unity
+
+Layers (under Inspector)
+[Tiles] Background
+[Tiles] Floors
+[Tiles] Walls
+[Tiles] Furniture Behind
+[Tiles] Decorations Behind
+[Prefab] Environment Prefabs Behind
+[Prefab] Character
+[Prefab] Other
+[Tiles] Furniture Front
+[Tiles] Decoration Front
+
+
+
+
 _**Other**_
 
 # SEMESTER 1:
