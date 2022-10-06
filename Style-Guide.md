@@ -88,3 +88,29 @@ If we still do possession
 * **Salt Shaker**
 * - Temporary barrier
 
+# UI Art
+
+UI Art assets will be a more hand drawn high resolution raster images unlike the small pixel art assets for the rest of the game. The purpose of this is to make the UI stand out.
+
+## How To
+
+* Canvas: 16:9 aspect ratio and 2K resolution should be enough (2560x1440px).
+* Take a screenshot of the game and scale it up to be approximately the size of the game view, this will be there for a scale and colour palette reference.
+
+## UI Art Style
+
+**Line art & Painterly style**
+
+Step by Step
+
+* Sketch
+* Line art (line width: medium/thick, try to match with the Grimoire)
+* Fill colour
+* Change line art colour to a darker and more vibrant version of the fill colour with gradients in accordance with lighting
+* Add some shading with a thick paint brush with medium/high opacity, high blend and only somewhat darker/more vibrant than the fill colour so it blends nicely.
+
+
+
+
+
+
