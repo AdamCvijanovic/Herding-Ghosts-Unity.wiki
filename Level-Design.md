@@ -68,18 +68,24 @@ _**Asset Prefabs**_
 * Pantry Prefab
 
 # Layering in Unity
+For the tile map, each layer is a new 2D rectangular grid in the hierarchy. In the inspector under Tilemp Renderer and Order Layer set the numbers from 0-however many layers you need. If it requires collision, you can add a 2D Tilemap collider component to the square tiles and make edits if necessary so the collider matches the object.
 
-Layers (under Inspector)
-[Tiles] Background
-[Tiles] Floors
-[Tiles] Walls
-[Tiles] Furniture Behind
-[Tiles] Decorations Behind
-[Prefab] Environment Prefabs Behind
-[Prefab] Character
-[Prefab] Other
-[Tiles] Furniture Front
-[Tiles] Decoration Front
+Layering non-tilemap objects is possible if the Game Object has a Sprite Renderer component using the same technique as above.
+
+
+**_Below is a guide to which layers should be in what order from bottom (0) to top._**
+
+**Grids:**
+* [Tiles] Background
+* [Tiles] Floors
+* [Tiles] Walls
+* [Tiles] Furniture Behind
+* [Tiles] Decorations Behind
+* [Prefab] Environment Prefabs Behind
+* [Prefab] Character
+* [Prefab] Other
+* [Tiles] Furniture Front
+* [Tiles] Decoration Front
 
 
 
