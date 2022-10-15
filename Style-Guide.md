@@ -4,6 +4,7 @@
 * Pixels Per Unit = 32 (This needs to be the same for every asset to retain pixel size consistency)
 * Filter mode = Point
 * Compression = None
+* **Sprite Sheets:** Set Sprite to Multiple instead of Single, slice at the resolution of each sprite * More on sprite sheets in Animation ie setting up a sprite sheet
 
 # Size Consistency
 
@@ -24,7 +25,8 @@ _The apple is 24px which looks a little giant next to her still but it's the sma
 
 * Every sprite has some form of line art which is typically drawn first to discern readability 
 * Line art is never black, it is is usually a darker and hue-shifted variation on the fill colour
-* Blending modes are used to add vibrancy
+* Shading style is akin to Cell Shading, using typically a blue/purple hue shadow and sometimes gradients to make it a little spicy
+* Blending modes such as overlay and colour dodge are used to add vibrancy, use with gradients/non pixel brushes to add a kind of soft glow to the lighting of the sprite
 
 ![IngredientsSample](https://user-images.githubusercontent.com/98629617/185557285-51834ff8-10ec-47cd-9c1b-34daf7c899bc.PNG)
 
