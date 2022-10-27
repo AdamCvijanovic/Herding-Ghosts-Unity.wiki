@@ -1,12 +1,10 @@
 * Player movement: 2D x & y axis
-* Object pickup: broom, salt
-* Salt to salt line: on drop salt becomes salt line
-* Ghost movement: 1 type that seeks out the daughter
-* Item possession: 1 ghost type that possesses items
-* Possessable items: cauldron, vase.
-* Timer: at 0 = win
-* Fear meter: at 100 = lose
-* Menu's: Main, Pause
-* Music
-* SFX: Broom swipe, steps on wood, ghost sounds (hit, wail, spawn)
-* Daughter movement
+* Object pickup: broom, ingredients and food.
+* Ghost customers spawn one at a time from the shop door and walk up to the counter.
+* Food Crafting: player throws ingredients into the cauldron and spawns food.
+* Timer: at 0 = customer leaves.
+* Plants grow from seedling.
+* Player starts the level with a limited stock of ingredients for the level
+* Menu's: Main, Grimoire (pause, settings, recipes, help, quit)
+* Background Music
+* SFX
