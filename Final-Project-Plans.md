@@ -1,10 +1,6 @@
 ## Levels
-* Tutorial Level.
-* 10 different levels, changes don’t need to be drastic.
-* Second floor.
-* Basement floor.
-* Outside garden level?
-* Seasons.
+* Level 1: Tutorial Level with 3 ghost customer.
+* Level 2: Normal level with 5 ghost customers
 
 ## Gameplay
 * Possessed objects.
@@ -26,10 +22,38 @@
 * Ghost scare, channeled delay (1 sec max), all ghosts are invisible to daughter, objects are not invisible, ghosts have a scare animation
 
 ## 2D Art
-* Room specific objects & textures (e.g., toilets and bathroom tiles).
-* Game poster & other touchpoints (planning).
+* Low detail Player image
+* High detail Player image
+* 3 low detail Customer images
+* 3 High detail customer images
+* High detail Grandma ghost image
+* Intro cutscene images
+* 
 
 ## Animations
-* Different possessed object animations
-* Grandma animations
+
+### Witch
+* Idle
+* Movement normal
+* Movement Holding
+
+### Customers
+* Idle
+
+### Background
+* Spider in web
+* Spider out web
+* Cat rolling dough
+* Cauldron Idle
+* Cauldron Stirring
+* Cauldron Success
+* Catcifer
+* Ghost Mouse
+* Crystal Ball
+* Moving plants
+* Cash register
+* Outside sprouts moving
+* Rabbit running outside
+* Sun spot in greenhouse background
+
 
