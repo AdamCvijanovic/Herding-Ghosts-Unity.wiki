@@ -7,10 +7,10 @@
 ![Witch_Player_ColourVariation](https://user-images.githubusercontent.com/98629617/185569166-e65ed3aa-80a7-4ddf-b1a6-803f19706b0d.png) (lily)
 
 ## Ghost Customers
+![93C49F95-0CF6-413D-8B59-A2E3D230A3B8](https://user-images.githubusercontent.com/13725417/198199080-1e8c4bb6-007a-46d5-8a28-eb5d5956eaa8.png)
 
 ## Ghost Cat Worker
-
-## Ghost Dog Worker
+![E03584CC-6419-41EB-AB42-6B07D02FEA56](https://user-images.githubusercontent.com/13725417/198199077-3e178c7f-a305-4814-baaa-d17542d3b85a.png)
 
 # Prop Concepts
 ![Bakery_Concepts](https://user-images.githubusercontent.com/98629617/185569414-a3b9e365-ef88-4bc0-8eae-41add03b9b36.png) (lily)
@@ -21,21 +21,6 @@
 ![Outdoor_Lvl_Concept](https://user-images.githubusercontent.com/98629617/185569694-fa07da8a-4059-4678-b4a2-ff945f73f3c4.png)
 ![Bakery Shopfront Rough Sketches](https://user-images.githubusercontent.com/98629617/185569482-72e72064-ea1b-4347-8047-08c41f32cca4.PNG)
 ![Baker_Shopfront_Concepts](https://user-images.githubusercontent.com/98629617/185569551-01dd43fc-72e7-4f9b-a466-809d669a551c.png) (lily)
-
-
-## Daughter Concept Art
-
-![IMG_1399](https://user-images.githubusercontent.com/13725417/162928166-42ea5336-fddc-4059-b10d-9eb88dcb8642.png)
-![IMG_1400](https://user-images.githubusercontent.com/13725417/162928215-1d18be9e-86f4-4756-872c-c3d533a86f05.png)
-
-![IMG_1403](https://user-images.githubusercontent.com/13725417/162928228-70ba02b3-4304-4f76-b0cf-c3fb8d28ea75.jpg)
-![IMG_1402](https://user-images.githubusercontent.com/13725417/162928247-8cba8896-156a-408c-a9d9-58f055486a59.jpg)
-![IMG_1401](https://user-images.githubusercontent.com/13725417/162928264-7265a8d1-4249-41dd-af09-7a085230d452.jpg)
-![Daughter](https://user-images.githubusercontent.com/13725417/166407724-c3bb1af1-dc42-40ee-babb-b20c561fcc77.png)
-![daughterfear1](https://user-images.githubusercontent.com/13725417/166407732-889b9cf1-5821-4a55-a516-31b7ecfd2c65.png)
-![daughterfear2](https://user-images.githubusercontent.com/13725417/166407734-8485edf3-8619-489a-92c5-398fa64aa7b6.png)
-![daughterfear3](https://user-images.githubusercontent.com/13725417/166407775-41023af4-17f4-4583-92e3-494b4ce52873.png)
-
 
 
 
@@ -49,35 +34,6 @@
 ![grandma](https://user-images.githubusercontent.com/13725417/166407519-54777e8d-3480-41ae-b56b-daab483c60b7.png)
 
 
-
-## Ghost Concept Art
-![IMG_1410](https://user-images.githubusercontent.com/13725417/162930885-a2c4e18d-678a-4550-882d-78ffdb0f90c6.PNG)
-![ghosts](https://user-images.githubusercontent.com/13725417/166407525-5a28e3ac-509b-45cf-9f0e-b0af15a52f67.png)
-
-
-
-
-
-# ENVIRONMENT CONCEPT ART
-
-## Background Concept Art
-![Kitchen_Concepts_Lily](https://user-images.githubusercontent.com/13725417/162931746-09e54925-809e-44df-8008-b2f8176c7950.png)
-![IMG_1409-1](https://user-images.githubusercontent.com/13725417/162930406-59f8c3a1-3993-45d7-9bb5-d5a78d03d8ca.png)
-
-
-
-## Background Object Concept Art
-![IMG_1409-2](https://user-images.githubusercontent.com/13725417/162930451-589dff25-5900-467b-a08b-5d2ddc1796dc.png)
-![cauldronAnimation](https://user-images.githubusercontent.com/13725417/162931404-24a20a89-ac89-4c3b-9e63-c393ff1935b0.png)
-![saltPentagram](https://user-images.githubusercontent.com/13725417/166407695-295e57f7-3c02-483b-a9e5-01f4b63a5600.png)
-
-
-
-## Interactive Object Concept Art
-![Broom](https://user-images.githubusercontent.com/13725417/162931441-12147f78-5191-41b4-8d77-7ae64273f7d9.png)
-![SaltShaker](https://user-images.githubusercontent.com/13725417/166407554-8c7e8b4e-c208-4787-ba8d-076d16ac1c6c.png)
-
-
 # Menu Concept Art
 
 ## Main Menu
@@ -88,6 +44,5 @@
 
 
 ## In-game Menu
-![ChalkBoard](https://user-images.githubusercontent.com/13725417/166407627-d4b8e52f-049e-4fae-b744-8150fa2e64e0.png)
-
+![Capture](https://user-images.githubusercontent.com/13725417/198199306-ece1fa71-1619-4d4c-8c30-60ff38a6ecb3.png)
 
