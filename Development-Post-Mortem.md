@@ -36,3 +36,5 @@
 * Getting the idea of the game nailed before development
 * Be more proactive in discord and other software and encouraging others to do the same
 * Be more assertive and positive to allow for motivation and diligence towards the development of the game.
+
+![169305900](https://user-images.githubusercontent.com/98629617/205426652-614015df-5e7b-4ed1-bf0a-af1e707722ae.jpg)
